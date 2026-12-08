@@ -1,0 +1,95 @@
+{
+  "idle": {
+    "file": "duck-idle.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 4,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      820,
+      180,
+      100,
+      160
+    ],
+    "loop": true
+  },
+  "scared": {
+    "file": "duck-scared.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 6,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      75,
+      80,
+      250,
+      105,
+      120,
+      160
+    ],
+    "loop": false
+  },
+  "flap": {
+    "file": "duck-flap.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 6,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      105,
+      70,
+      110,
+      70,
+      75,
+      105
+    ],
+    "loop": true
+  },
+  "wave": {
+    "file": "duck-wave.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 6,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      120,
+      70,
+      135,
+      85,
+      160,
+      170
+    ],
+    "loop": false
+  },
+  "joy": {
+    "file": "duck-joy.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 6,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      180,
+      95,
+      90,
+      145,
+      115,
+      205
+    ],
+    "loop": false
+  }
+}

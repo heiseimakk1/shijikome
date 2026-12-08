@@ -1,0 +1,192 @@
+{
+  "idle": {
+    "file": "rabbit-idle.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 6,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      520,
+      110,
+      145,
+      100,
+      140,
+      420
+    ],
+    "loop": true
+  },
+  "walk": {
+    "file": "rabbit-walk.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 8,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      92,
+      92,
+      92,
+      92,
+      92,
+      92,
+      92,
+      92
+    ],
+    "loop": true
+  },
+  "run": {
+    "file": "rabbit-run.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 6,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      65,
+      55,
+      65,
+      65,
+      55,
+      65
+    ],
+    "loop": true
+  },
+  "jump": {
+    "file": "rabbit-jump.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 3,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      120,
+      115,
+      140
+    ],
+    "loop": false
+  },
+  "fall": {
+    "file": "rabbit-fall.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 2,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      120,
+      130
+    ],
+    "loop": false
+  },
+  "land": {
+    "file": "rabbit-land.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 4,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      75,
+      65,
+      75,
+      100
+    ],
+    "loop": false
+  },
+  "clock": {
+    "file": "rabbit-clock.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 3,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      120,
+      360,
+      150
+    ],
+    "loop": false
+  },
+  "jump-high": {
+    "file": "rabbit-jump-high.png",
+    "frameWidth": 40,
+    "frameHeight": 43,
+    "count": 5,
+    "origin": [
+      20,
+      43
+    ],
+    "durationMs": [
+      72,
+      72,
+      76,
+      86,
+      150
+    ],
+    "loop": false
+  },
+  "fall-high": {
+    "file": "rabbit-fall-high.png",
+    "frameWidth": 40,
+    "frameHeight": 43,
+    "count": 4,
+    "origin": [
+      20,
+      43
+    ],
+    "durationMs": [
+      88,
+      86,
+      94,
+      116
+    ],
+    "loop": false
+  },
+  "hit": {
+    "file": "rabbit-hit.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 3,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      75,
+      80,
+      120
+    ],
+    "loop": false
+  },
+  "death": {
+    "file": "rabbit-death.png",
+    "frameWidth": 20,
+    "frameHeight": 29,
+    "count": 3,
+    "origin": [
+      10,
+      29
+    ],
+    "durationMs": [
+      105,
+      95,
+      400
+    ],
+    "loop": false
+  }
+}
